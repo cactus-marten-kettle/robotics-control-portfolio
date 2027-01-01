@@ -1,0 +1,233 @@
+qr,test,expected,observed,actions,retained
+00,unknown,REJECT,REJECT,0,0
+01,unknown,REJECT,REJECT,0,0
+02,unknown,REJECT,REJECT,0,0
+03,unknown,REJECT,REJECT,0,0
+04,unknown,REJECT,REJECT,0,0
+05,unknown,REJECT,REJECT,0,0
+06,unknown,REJECT,REJECT,0,0
+07,unknown,REJECT,REJECT,0,0
+08,unknown,REJECT,REJECT,0,0
+09,unknown,REJECT,REJECT,0,0
+10,unknown,REJECT,REJECT,0,0
+12,unknown,REJECT,REJECT,0,0
+14,unknown,REJECT,REJECT,0,0
+15,unknown,REJECT,REJECT,0,0
+16,unknown,REJECT,REJECT,0,0
+17,unknown,REJECT,REJECT,0,0
+18,unknown,REJECT,REJECT,0,0
+19,unknown,REJECT,REJECT,0,0
+20,unknown,REJECT,REJECT,0,0
+21,unknown,REJECT,REJECT,0,0
+22,unknown,REJECT,REJECT,0,0
+23,unknown,REJECT,REJECT,0,0
+24,unknown,REJECT,REJECT,0,0
+25,unknown,REJECT,REJECT,0,0
+26,unknown,REJECT,REJECT,0,0
+27,unknown,REJECT,REJECT,0,0
+28,unknown,REJECT,REJECT,0,0
+29,unknown,REJECT,REJECT,0,0
+30,unknown,REJECT,REJECT,0,0
+32,unknown,REJECT,REJECT,0,0
+34,unknown,REJECT,REJECT,0,0
+35,unknown,REJECT,REJECT,0,0
+36,unknown,REJECT,REJECT,0,0
+37,unknown,REJECT,REJECT,0,0
+38,unknown,REJECT,REJECT,0,0
+39,unknown,REJECT,REJECT,0,0
+40,unknown,REJECT,REJECT,0,0
+41,unknown,REJECT,REJECT,0,0
+42,unknown,REJECT,REJECT,0,0
+43,unknown,REJECT,REJECT,0,0
+44,unknown,REJECT,REJECT,0,0
+45,unknown,REJECT,REJECT,0,0
+46,unknown,REJECT,REJECT,0,0
+47,unknown,REJECT,REJECT,0,0
+48,unknown,REJECT,REJECT,0,0
+49,unknown,REJECT,REJECT,0,0
+50,unknown,REJECT,REJECT,0,0
+51,unknown,REJECT,REJECT,0,0
+52,unknown,REJECT,REJECT,0,0
+53,unknown,REJECT,REJECT,0,0
+54,unknown,REJECT,REJECT,0,0
+55,unknown,REJECT,REJECT,0,0
+56,unknown,REJECT,REJECT,0,0
+57,unknown,REJECT,REJECT,0,0
+58,unknown,REJECT,REJECT,0,0
+59,unknown,REJECT,REJECT,0,0
+60,unknown,REJECT,REJECT,0,0
+61,unknown,REJECT,REJECT,0,0
+62,unknown,REJECT,REJECT,0,0
+63,unknown,REJECT,REJECT,0,0
+64,unknown,REJECT,REJECT,0,0
+65,unknown,REJECT,REJECT,0,0
+66,unknown,REJECT,REJECT,0,0
+67,unknown,REJECT,REJECT,0,0
+68,unknown,REJECT,REJECT,0,0
+69,unknown,REJECT,REJECT,0,0
+70,unknown,REJECT,REJECT,0,0
+71,unknown,REJECT,REJECT,0,0
+72,unknown,REJECT,REJECT,0,0
+73,unknown,REJECT,REJECT,0,0
+74,unknown,REJECT,REJECT,0,0
+75,unknown,REJECT,REJECT,0,0
+76,unknown,REJECT,REJECT,0,0
+77,unknown,REJECT,REJECT,0,0
+78,unknown,REJECT,REJECT,0,0
+79,unknown,REJECT,REJECT,0,0
+80,unknown,REJECT,REJECT,0,0
+81,unknown,REJECT,REJECT,0,0
+82,unknown,REJECT,REJECT,0,0
+83,unknown,REJECT,REJECT,0,0
+84,unknown,REJECT,REJECT,0,0
+85,unknown,REJECT,REJECT,0,0
+86,unknown,REJECT,REJECT,0,0
+87,unknown,REJECT,REJECT,0,0
+88,unknown,REJECT,REJECT,0,0
+89,unknown,REJECT,REJECT,0,0
+90,unknown,REJECT,REJECT,0,0
+91,unknown,REJECT,REJECT,0,0
+92,unknown,REJECT,REJECT,0,0
+93,unknown,REJECT,REJECT,0,0
+94,unknown,REJECT,REJECT,0,0
+95,unknown,REJECT,REJECT,0,0
+96,unknown,REJECT,REJECT,0,0
+97,unknown,REJECT,REJECT,0,0
+98,unknown,REJECT,REJECT,0,0
+99,unknown,REJECT,REJECT,0,0
+11,nominal,OK,OK,2,2
+11,missing0,ORDER,ORDER,0,0
+11,duplicate0,ORDER,ORDER,0,0
+11,missing1,ORDER,ORDER,0,0
+11,duplicate1,ORDER,ORDER,0,1
+11,missing2,ORDER,ORDER,0,1
+11,duplicate2,ORDER,ORDER,1,1
+11,missing3,ORDER,ORDER,1,1
+11,duplicate3,ORDER,ORDER,1,1
+11,missing4,ORDER,ORDER,1,1
+11,duplicate4,ORDER,ORDER,1,1
+11,missing5,ORDER,ORDER,1,1
+11,duplicate5,ORDER,ORDER,1,2
+11,missing6,ORDER,ORDER,1,2
+11,duplicate6,ORDER,ORDER,2,2
+11,missing7,ORDER,ORDER,2,2
+11,duplicate7,ORDER,ORDER,2,2
+11,missing8,INCOMPLETE,INCOMPLETE,2,2
+11,duplicate8,ORDER,ORDER,2,2
+11,event03,BED,BED,0,0
+11,event1,SCAN,SCAN,0,0
+11,"event2(3, True)",LOCK,LOCK,0,1
+11,"event2(1, False)",LOCK,LOCK,0,1
+11,"event3(5001, True)",TIME,TIME,1,1
+11,"event3(100, False)",TIME,TIME,1,1
+11,"event3(4999, True)",OK,OK,2,2
+11,event41,BED,BED,1,1
+11,event5,SCAN,SCAN,1,1
+11,"event6(1, True)",LOCK,LOCK,1,2
+11,"event6(3, False)",LOCK,LOCK,1,2
+11,"event7(5001, True)",TIME,TIME,2,2
+11,"event7(100, False)",TIME,TIME,2,2
+11,"event7(4999, True)",OK,OK,2,2
+11,parking,PARK,PARK,2,2
+13,nominal,OK,OK,2,2
+13,missing0,ORDER,ORDER,0,0
+13,duplicate0,ORDER,ORDER,0,0
+13,missing1,ORDER,ORDER,0,0
+13,duplicate1,ORDER,ORDER,0,1
+13,missing2,ORDER,ORDER,0,1
+13,duplicate2,ORDER,ORDER,1,1
+13,missing3,ORDER,ORDER,1,1
+13,duplicate3,ORDER,ORDER,1,1
+13,missing4,ORDER,ORDER,1,1
+13,duplicate4,ORDER,ORDER,1,1
+13,missing5,ORDER,ORDER,1,1
+13,duplicate5,ORDER,ORDER,1,2
+13,missing6,ORDER,ORDER,1,2
+13,duplicate6,ORDER,ORDER,2,2
+13,missing7,ORDER,ORDER,2,2
+13,duplicate7,ORDER,ORDER,2,2
+13,missing8,INCOMPLETE,INCOMPLETE,2,2
+13,duplicate8,ORDER,ORDER,2,2
+13,event03,BED,BED,0,0
+13,event1,SCAN,SCAN,0,0
+13,"event2(1, True)",LOCK,LOCK,0,1
+13,"event2(3, False)",LOCK,LOCK,0,1
+13,"event3(5001, True)",TIME,TIME,1,1
+13,"event3(100, False)",TIME,TIME,1,1
+13,"event3(4999, True)",OK,OK,2,2
+13,event41,BED,BED,1,1
+13,event5,SCAN,SCAN,1,1
+13,"event6(3, True)",LOCK,LOCK,1,2
+13,"event6(1, False)",LOCK,LOCK,1,2
+13,"event7(5001, True)",TIME,TIME,2,2
+13,"event7(100, False)",TIME,TIME,2,2
+13,"event7(4999, True)",OK,OK,2,2
+13,parking,PARK,PARK,2,2
+31,nominal,OK,OK,2,2
+31,missing0,ORDER,ORDER,0,0
+31,duplicate0,ORDER,ORDER,0,0
+31,missing1,ORDER,ORDER,0,0
+31,duplicate1,ORDER,ORDER,0,1
+31,missing2,ORDER,ORDER,0,1
+31,duplicate2,ORDER,ORDER,1,1
+31,missing3,ORDER,ORDER,1,1
+31,duplicate3,ORDER,ORDER,1,1
+31,missing4,ORDER,ORDER,1,1
+31,duplicate4,ORDER,ORDER,1,1
+31,missing5,ORDER,ORDER,1,1
+31,duplicate5,ORDER,ORDER,1,2
+31,missing6,ORDER,ORDER,1,2
+31,duplicate6,ORDER,ORDER,2,2
+31,missing7,ORDER,ORDER,2,2
+31,duplicate7,ORDER,ORDER,2,2
+31,missing8,INCOMPLETE,INCOMPLETE,2,2
+31,duplicate8,ORDER,ORDER,2,2
+31,event01,BED,BED,0,0
+31,event1,SCAN,SCAN,0,0
+31,"event2(3, True)",LOCK,LOCK,0,1
+31,"event2(1, False)",LOCK,LOCK,0,1
+31,"event3(5001, True)",TIME,TIME,1,1
+31,"event3(100, False)",TIME,TIME,1,1
+31,"event3(4999, True)",OK,OK,2,2
+31,event43,BED,BED,1,1
+31,event5,SCAN,SCAN,1,1
+31,"event6(1, True)",LOCK,LOCK,1,2
+31,"event6(3, False)",LOCK,LOCK,1,2
+31,"event7(5001, True)",TIME,TIME,2,2
+31,"event7(100, False)",TIME,TIME,2,2
+31,"event7(4999, True)",OK,OK,2,2
+31,parking,PARK,PARK,2,2
+33,nominal,OK,OK,2,2
+33,missing0,ORDER,ORDER,0,0
+33,duplicate0,ORDER,ORDER,0,0
+33,missing1,ORDER,ORDER,0,0
+33,duplicate1,ORDER,ORDER,0,1
+33,missing2,ORDER,ORDER,0,1
+33,duplicate2,ORDER,ORDER,1,1
+33,missing3,ORDER,ORDER,1,1
+33,duplicate3,ORDER,ORDER,1,1
+33,missing4,ORDER,ORDER,1,1
+33,duplicate4,ORDER,ORDER,1,1
+33,missing5,ORDER,ORDER,1,1
+33,duplicate5,ORDER,ORDER,1,2
+33,missing6,ORDER,ORDER,1,2
+33,duplicate6,ORDER,ORDER,2,2
+33,missing7,ORDER,ORDER,2,2
+33,duplicate7,ORDER,ORDER,2,2
+33,missing8,INCOMPLETE,INCOMPLETE,2,2
+33,duplicate8,ORDER,ORDER,2,2
+33,event01,BED,BED,0,0
+33,event1,SCAN,SCAN,0,0
+33,"event2(1, True)",LOCK,LOCK,0,1
+33,"event2(3, False)",LOCK,LOCK,0,1
+33,"event3(5001, True)",TIME,TIME,1,1
+33,"event3(100, False)",TIME,TIME,1,1
+33,"event3(4999, True)",OK,OK,2,2
+33,event43,BED,BED,1,1
+33,event5,SCAN,SCAN,1,1
+33,"event6(3, True)",LOCK,LOCK,1,2
+33,"event6(1, False)",LOCK,LOCK,1,2
+33,"event7(5001, True)",TIME,TIME,2,2
+33,"event7(100, False)",TIME,TIME,2,2
+33,"event7(4999, True)",OK,OK,2,2
+33,parking,PARK,PARK,2,2

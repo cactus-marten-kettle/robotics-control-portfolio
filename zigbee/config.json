@@ -1,0 +1,72 @@
+{
+  "map": {
+    "width_m": 2.9,
+    "height_m": 1.75,
+    "grid_m": 0.5
+  },
+  "serial": {
+    "port": "AUTO",
+    "baudrate": 9600,
+    "timeout_s": 0.2,
+    "reconnect_s": 2.0
+  },
+  "nodes": [
+    {
+      "name": "N1",
+      "x": 0.0,
+      "y": 0.0,
+      "height": 0.0,
+      "rssi_offset": 0.0,
+      "enabled": true
+    },
+    {
+      "name": "N2",
+      "x": 2.9,
+      "y": 0.0,
+      "height": 0.0,
+      "rssi_offset": 0.0,
+      "enabled": true
+    },
+    {
+      "name": "N3",
+      "x": 2.9,
+      "y": 1.75,
+      "height": 0.0,
+      "rssi_offset": 0.0,
+      "enabled": true
+    },
+    {
+      "name": "N4",
+      "x": 0.0,
+      "y": 1.75,
+      "height": 0.0,
+      "rssi_offset": 0.0,
+      "enabled": true
+    }
+  ],
+  "pathloss": {
+    "rssi_d0": -42.5,
+    "d0_m": 1.0,
+    "n": 2.7
+  },
+  "fingerprint": {
+    "db_path": "data/fingerprint.csv",
+    "k": 3,
+    "max_rssi": -128
+  },
+  "locate": {
+    "mode": "trilateration",
+    "solver": "evo_imm_bayes",
+    "smooth_window": 2,
+    "rssi_sigma": 4.5,
+    "common_lambda": 0.08,
+    "huber_delta": 6.0,
+    "max_speed_mps": 1.4,
+    "grid_step_m": 0.06,
+    "kf_accel_std": 0.5,
+    "kf_meas_std": 1.5
+  },
+  "recording": {
+    "out_dir": "data/raw"
+  }
+}

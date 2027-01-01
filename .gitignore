@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pkl
+*.vi
+*.slx
+*.hex
+*.bin
+*.mat
+thermal/output/
+thermal/data.csv
+thermal/group_results.csv
+zigbee/data/
+.ruff_cache/
